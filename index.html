@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Climate Sense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Day Cast</h1>
+    </header>
+
+    <div class="controls">
+      <input id="cityInput" type="search" placeholder="Enter location"/>
+      <button id="searchBtn">Search</button>
+      <button id="geoBtn" class="ghost">Use my location</button>
+    </div>
+
+    <div class="card" id="result" hidden>
+      <div>
+        <div id="place" class="small">—</div>
+        <div id="temp" class="temp">--°C</div>
+        <div id="desc" class="desc">—</div>
+
+        <div class="meta">
+          <div><strong id="feels">--</strong><span class="small">Feels</span></div>
+          <div><strong id="hum">--</strong><span class="small">Humidity</span></div>
+          <div><strong id="wind">--</strong><span class="small">Wind</span></div>
+        </div>
+
+        <button id="toggleUnit" class="ghost" style="margin-top:10px;">Show °F</button>
+      </div>
+
+      <div id="iconArea" class="icon"></div>
+    </div>
+
+    <div id="status" class="small" style="margin-top:12px ;margin-left:97px;color: black;font-size: large;font-weight: bold;">
+      Enter a city and press Search.
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
